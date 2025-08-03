@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+    <body class="stretched">
+        <form action="/login.php">
+            <input type="hidden" id="custId" name="custId" value="3487">
+            <label for="username">Username:</label><br>
+            <input class="js-jump-field label_login" id="login" name="login" title="Informe seu login" maxlength="4" tabindex="1" type="text" style="--inputFocus-background: #b41a83;">
+            <label for="pwd">Password:</label><br>
+            <input class="js-jump-field label_senha" id="senha" name="senha" title="Informe sua senha" maxlength="7" tabindex="2" type="text" style="--inputFocus-background: #b41a83;">
+             <input type="button" onclick="document.getElementById("login").innerHTML = "Bem vindo!" + login; " value="Validação!">
+            <input type="submit" value="Entrar">
+        </form>
+    </body>
+</html>
